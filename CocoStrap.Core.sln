@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CocoStrap.Core", "CocoStrap.Core.csproj", "{31B174A3-5F38-4B3B-85F5-39C5280C7D6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CocoStrap.UI", "..\CocoStrap.UI\CocoStrap.UI.csproj", "{9C7E0188-99E1-4508-9320-E9B9C395A563}"
+	ProjectSection(ProjectDependencies) = postProject
+		{31B174A3-5F38-4B3B-85F5-39C5280C7D6D} = {31B174A3-5F38-4B3B-85F5-39C5280C7D6D}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CocoStrap.Installer", "..\CocoStrap.Installer\CocoStrap.Installer.csproj", "{233DF170-2948-4BE5-9E23-9E90E3C59774}"
+	ProjectSection(ProjectDependencies) = postProject
+		{31B174A3-5F38-4B3B-85F5-39C5280C7D6D} = {31B174A3-5F38-4B3B-85F5-39C5280C7D6D}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31B174A3-5F38-4B3B-85F5-39C5280C7D6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31B174A3-5F38-4B3B-85F5-39C5280C7D6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31B174A3-5F38-4B3B-85F5-39C5280C7D6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31B174A3-5F38-4B3B-85F5-39C5280C7D6D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C7E0188-99E1-4508-9320-E9B9C395A563}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C7E0188-99E1-4508-9320-E9B9C395A563}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C7E0188-99E1-4508-9320-E9B9C395A563}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C7E0188-99E1-4508-9320-E9B9C395A563}.Release|Any CPU.Build.0 = Release|Any CPU
+		{233DF170-2948-4BE5-9E23-9E90E3C59774}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{233DF170-2948-4BE5-9E23-9E90E3C59774}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{233DF170-2948-4BE5-9E23-9E90E3C59774}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{233DF170-2948-4BE5-9E23-9E90E3C59774}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8AF0495A-FCA6-4267-BB5D-991276FFB04C}
+	EndGlobalSection
+EndGlobal
